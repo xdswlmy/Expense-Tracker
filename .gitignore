@@ -1,0 +1,7 @@
+pycache/
+*.pyc
+expenses.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
